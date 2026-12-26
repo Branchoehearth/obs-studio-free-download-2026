@@ -72,7 +72,7 @@ Release 33.0 moved browser sources onto a newer Chromium Embedded Framework, rew
 <details>
 <summary>Is OBS Studio 2026 really free?</summary>
 
-Yes. OBS Studio is free and open-source software under the GPLv2, developed by the OBS Project and its contributors. The program has no trial, no watermark and no paid tier.
+Yes. OBS Studio is free and open-source, developed by the OBS Project and its contributors. The program has no trial, no watermark and no paid tier.
 
 </details>
 
