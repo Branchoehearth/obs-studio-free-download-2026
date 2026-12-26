@@ -2,7 +2,9 @@
 
 Free open-source studio for video recording and live streaming with scene compositing, mixing, encoding and multi-platform output
 
-[![Install on Windows](screenshots/btn_download.png)](#)
+<p align="center">
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+</p>
 
 OBS Studio 2026 is the current Windows build of the OBS Project's open-source production suite. The stable line is 33.0, and 33.0.3 shipped on 22 November 2026 after two hotfixes to the 33.0.0 release of 23 October. It composites scenes from window, display, game, camera, browser and media sources, mixes each source's audio through filters, and encodes the result with NVENC, AMF, QuickSync or the x264 software encoder, either to disk or to an RTMP service.
 
@@ -17,6 +19,10 @@ Release 33.0 moved browser sources onto a newer Chromium Embedded Framework, rew
 ![OBS Studio 30.1.2 interface with scene collection and audio mixer visible](screenshots/obs_portable_3012.png)
 
 ![OBS Studio audio settings window with general and device configuration](screenshots/obs_audio_settings.png)
+
+<p align="center">
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+</p>
 
 ## What's inside
 
@@ -81,6 +87,10 @@ Existing third-party plugins continue to load from their legacy install location
 ## Notes
 
 Unofficial package. This Windows build was assembled independently and is not published or endorsed by the OBS Project. Names and logos stay with their owners. Use it at your own risk; it comes without warranty.
+
+<p align="center">
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+</p>
 
 ## License
 
