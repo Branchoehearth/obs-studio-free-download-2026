@@ -1,6 +1,11 @@
-# OBS Studio 2026
-
-Free open-source studio for video recording and live streaming with scene compositing, mixing, encoding and multi-platform output
+<p align="center"><img src="screenshots/logo.png" alt="OBS Studio 2026 logo" width="96"></p>
+<h1 align="center">OBS Studio 2026</h1>
+<p align="center">Free open-source studio for video recording and live streaming with scene compositing, mixing, encoding and multi-platform output</p>
+<p align="center">
+  <img alt="License" src="https://img.shields.io/badge/license-Apache-2.0-blue">
+  <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
+  <img alt="Version" src="https://img.shields.io/badge/version-33.0.3-informational">
+</p>
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -64,25 +69,40 @@ Release 33.0 moved browser sources onto a newer Chromium Embedded Framework, rew
 
 ## FAQ
 
-### Is OBS Studio 2026 really free?
+<details>
+<summary>Is OBS Studio 2026 really free?</summary>
 
 Yes. OBS Studio is free and open-source software under the GPLv2, developed by the OBS Project and its contributors. The program has no trial, no watermark and no paid tier.
 
-### Which version is current in 2026?
+</details>
+
+<details>
+<summary>Which version is current in 2026?</summary>
 
 The stable line is 33.0, and 33.0.3 from 22 November 2026 is the latest stable build. A 33.1 beta appeared in early December 2026, but stable is the safer choice for production streams.
 
-### Will OBS work on a laptop without a dedicated GPU?
+</details>
+
+<details>
+<summary>Will OBS work on a laptop without a dedicated GPU?</summary>
 
 It will run, since the minimum is any DirectX 10.1 compatible GPU. For smooth streaming or recording a discrete NVIDIA or AMD card lets you use hardware encoding and frees the CPU. Without one, x264 encoding needs a strong processor.
 
-### Does OBS record without streaming?
+</details>
+
+<details>
+<summary>Does OBS record without streaming?</summary>
 
 Yes. Recording and streaming are separate outputs. Record locally to MP4 or MKV, use the replay buffer for instant clips, or run both at once with separate quality settings.
 
-### Will my plugins survive the upgrade to 33.0?
+</details>
+
+<details>
+<summary>Will my plugins survive the upgrade to 33.0?</summary>
 
 Existing third-party plugins continue to load from their legacy install locations until OBS Studio 34.0. New-style plugins use the updated folder structure, and OBS warns you when a profile references a missing encoder.
+
+</details>
 
 ## Notes
 
