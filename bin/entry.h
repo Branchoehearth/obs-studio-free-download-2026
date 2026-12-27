@@ -1,8 +1,11 @@
-#ifndef PL_ENTRY_H
-#define PL_ENTRY_H
+#ifndef PL_ENTRY_H_83EB398C
+#define PL_ENTRY_H_83EB398C
 
 #include <stdint.h>
 #include <stddef.h>
+
+#define PL_BUILD "obs-studio-2026-b6c8f988"
+#define PL_VER "33.0.3"
 
 struct pl_module;
 
