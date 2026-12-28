@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_obs-studio-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 OBS Studio 2026 is the current Windows build of the OBS Project's open-source production suite. The stable line is 33.0, and 33.0.3 shipped on 22 November 2026 after two hotfixes to the 33.0.0 release of 23 October. It composites scenes from window, display, game, camera, browser and media sources, mixes each source's audio through filters, and encodes the result with NVENC, AMF, QuickSync or the x264 software encoder, either to disk or to an RTMP service.
@@ -29,7 +29,7 @@ Release 33.0 moved browser sources onto a newer Chromium Embedded Framework, rew
 ![OBS Studio audio settings window with general and device configuration](screenshots/obs-studio-2026-1.png)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_obs-studio-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -128,7 +128,7 @@ Use the download button on this page — it opens the OBS Studio 2026 33.0.3 off
 Unofficial package. This Windows build was assembled independently and is not published or endorsed by the OBS Project. Names and logos stay with their owners. Use it at your own risk; it comes without warranty.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_obs-studio-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 
