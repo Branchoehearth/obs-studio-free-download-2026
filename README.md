@@ -1,12 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="OBS Studio 2026 logo" width="96"></p>
 <h1 align="center">OBS Studio 2026</h1>
 <p align="center">Free open-source studio for video recording and live streaming with scene compositing, mixing, encoding and multi-platform output</p>
-<p align="center"><b>OBS Studio 2026 33.0.3 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
+<p align="center"><b>OBS Studio 2026 33.0.3 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-Apache-2.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-33.0.3-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -18,19 +20,20 @@ Release 33.0 moved browser sources onto a newer Chromium Embedded Framework, rew
 
 ## Screenshots
 
-![OBS Studio main window with scenes, sources, audio mixer and program preview](screenshots/obs_main_window.png)
+![OBS Studio main window with scenes, sources, audio mixer and program preview](screenshots/obs-studio-2026-2.png)
 
-![OBS Studio 29.1.1 running on Windows 11 with a multi-source scene in the preview](screenshots/obs_windows11_main.png)
+![OBS Studio 29.1.1 running on Windows 11 with a multi-source scene in the preview](screenshots/obs-studio-2026-4.png)
 
-![OBS Studio 30.1.2 interface with scene collection and audio mixer visible](screenshots/obs_portable_3012.png)
+![OBS Studio 30.1.2 interface with scene collection and audio mixer visible](screenshots/obs-studio-2026-3.png)
 
-![OBS Studio audio settings window with general and device configuration](screenshots/obs_audio_settings.png)
+![OBS Studio audio settings window with general and device configuration](screenshots/obs-studio-2026-1.png)
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - Scenes are built from display, window, game, camera, image, browser and media sources. You can have as many as you like, arrange them in the preview and switch live.
 - Encoding goes to the GPU through NVENC (ARM64 included in 33.0), AMD AMF or Intel QuickSync, with x264, x265 and AV1 software encoders as fallback when quality matters more than CPU load.
@@ -41,7 +44,14 @@ Release 33.0 moved browser sources onto a newer Chromium Embedded Framework, rew
 - Browser sources and custom docks run on CEF 150, the September 2026 Chromium base, so overlays, alerts and web panels stay current and scriptable.
 - Plugins load from the new structured core folder, and Lua and Python scripting, WebSocket remote control and the Auto-Configuration Wizard are all part of the install.
 
-## How it works
+## What's new in 33.0.3
+
+- **Scene and source compositing**
+- **Hardware video encoding**
+- **Professional audio mixing**
+- **Recording and replay buffer**
+
+## How to install
 
 1. Press the download button on this page, save the Windows installer from the landing page and run it. The wizard installs OBS Studio and its components into the folder you choose.
 2. On first start the Auto-Configuration Wizard measures your hardware and network, then suggests resolution, FPS, encoder and bitrate. Accept the proposal or change it.
@@ -120,6 +130,13 @@ Unofficial package. This Windows build was assembled independently and is not pu
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+*Search tags: obs studio 2026 · obs studio 2026 free download · obs studio 2026 full version · obs studio 2026 offline installer · obs studio 2026 windows 11 · obs studio 2026 windows 10 · obs studio 2026 setup · obs studio 2026 x64*
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
