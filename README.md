@@ -34,7 +34,6 @@ Release 33.0 moved browser sources onto a newer Chromium Embedded Framework, rew
 
 ## Features
 
-
 - Scenes are built from display, window, game, camera, image, browser and media sources. You can have as many as you like, arrange them in the preview and switch live.
 - Encoding goes to the GPU through NVENC (ARM64 included in 33.0), AMD AMF or Intel QuickSync, with x264, x265 and AV1 software encoders as fallback when quality matters more than CPU load.
 - The audio mixer runs per-source filters: noise suppression, noise gate, compressor, limiter and VST plugins. 33.0 adds hotkey-controlled audio monitoring.
@@ -122,7 +121,6 @@ Use the download button on this page — it opens the OBS Studio 2026 33.0.3 off
 
 </details>
 
-
 ## Notes
 
 Unofficial package. This Windows build was assembled independently and is not published or endorsed by the OBS Project. Names and logos stay with their owners. Use it at your own risk; it comes without warranty.
@@ -130,9 +128,6 @@ Unofficial package. This Windows build was assembled independently and is not pu
 <p align="center">
   <a href="https://software-expert.cc/download_obs-studio-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: obs studio 2026 · obs studio 2026 free download · obs studio 2026 full version · obs studio 2026 offline installer · obs studio 2026 windows 11 · obs studio 2026 windows 10 · obs studio 2026 setup · obs studio 2026 x64*
 
 ## Credits
 
