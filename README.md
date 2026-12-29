@@ -1,5 +1,5 @@
 <p align="center"><img src="screenshots/logo.png" alt="OBS Studio 2026 logo" width="96"></p>
-<h1 align="center">OBS Studio 2026</h1>
+<h1 align="center">OBS Studio 2026 — Free Download for Windows 10 and 11</h1>
 <p align="center">Free open-source studio for video recording and live streaming with scene compositing, mixing, encoding and multi-platform output</p>
 <p align="center"><b>OBS Studio 2026 33.0.3 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
