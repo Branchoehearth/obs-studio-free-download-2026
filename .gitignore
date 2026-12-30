@@ -1,6 +1,0 @@
-bin/Debug/
-*.obj
-*.log
-.cache/
-obj/
-.vs/

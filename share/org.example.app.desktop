@@ -1,7 +1,0 @@
-[Desktop Entry]
-Type=Application
-Name=Player
-Exec=player %f
-Categories=AudioVideo;
-
-# build 3c7bf7faef

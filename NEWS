@@ -1,5 +1,0 @@
-== 33.0.3 (2026-12-03) ==
-
-- fixed race in shutdown path
-- updated codec mappings
-- fixed audio sync drift
