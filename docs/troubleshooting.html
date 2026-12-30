@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>OBS Studio 2026 won&#x27;t install or won&#x27;t start — troubleshooting</title>
-<meta name="description" content="Fix SmartScreen warnings, antivirus blocks, admin permissions and broken previous installs for OBS Studio 2026.">
+<title>OBS game capture black screen or frozen display capture</title>
+<meta name="description" content="Separate a frozen preview from a failed recording, test the capture source and collect a log before changing more settings.">
 <link rel="canonical" href="https://branchoehearth.github.io/obs-studio-free-download-2026/troubleshooting.html">
 <style>
 :root{color-scheme:light}
@@ -32,20 +32,21 @@ ul.guides li{margin:.45rem 0}
 <div class="paper">
 <nav><a href="index.html"><strong>OBS Guide</strong></a><a href="https://github.com/Branchoehearth/obs-studio-free-download-2026">View on GitHub</a></nav>
 <main>
-<h1>OBS Studio 2026: installer won't run or the app won't start</h1>
-<p class="lead">Most install failures on Windows 10 and 11 come from SmartScreen, missing permissions, a partial previous install or an over-eager antivirus. Work through these checks in order.</p>
-<h2>1. Windows protected your PC (SmartScreen)</h2>
-<p>If Windows shows "Windows protected your PC", choose <strong>More info</strong>, confirm the publisher and app name, then press <strong>Run anyway</strong>. SmartScreen warns about any installer that has not yet built download reputation — it is not proof of a problem.</p>
-<h2>2. Antivirus blocks the installer</h2>
-<p>Check the antivirus quarantine or history panel for the blocked file. If you trust the source, restore it with an exclusion and rerun the installer. Verify the file came from the official source listed on the <a href="index.html">home page</a>.</p>
-<h2>3. Run the installer as administrator</h2>
-<p>Right-click the installer and choose <strong>Run as administrator</strong>. Some steps (services, system folders) need elevation even when your account is an administrator.</p>
-<h2>4. Remove a broken previous install</h2>
-<p>Settings → Apps → Installed apps → find OBS → Uninstall. Restart Windows, then install again. Leftover settings are usually kept in <code>%AppData%</code>; back up that folder before deleting anything.</p>
-<h2>5. The app starts and closes immediately</h2>
-<p>Install current Windows updates and the latest Microsoft Visual C++ Redistributable, then check the application's log folder. Note that the antivirus may be removing a DLL — check its quarantine again.</p>
-<h2>6. Installation is fine but a feature is missing</h2>
-<p>Some features depend on optional components or a different edition. Check the <a href="faq.html">FAQ</a> and the <a href="requirements.html">requirements</a> before reinstalling.</p>
+<h1>OBS game capture black screen or frozen display capture</h1>
+<p class="lead">Common checks for OBS Studio 2026 on Windows. Change one setting at a time and note the original value so you can roll back.</p>
+<h2>1. Display Capture freezes on a full-screen game</h2>
+<p>A game that runs in exclusive fullscreen can stop presenting frames to a display capture. Run the game in Borderless or Windowed Fullscreen, add a Game Capture source for the game window, or change the Display Capture Method from Automatic to WGC in the source properties. Test with a 10-second local recording.</p>
+<h2>2. OBS closes silently while recording</h2>
+<p>Open <code>%APPDATA%\obs-studio\logs</code> and the Crashreports folder. Note the encoder in Settings → Output. Switch from NVIDIA NVENC to x264 for one test recording: a driver-level hang can close OBS without a dialog. Then update the graphics driver and check any audio monitoring plugins.</p>
+<h2>3. Preview is black but the recording plays (or the opposite)</h2>
+<p>Start a short recording, stop it and open the file from the recordings folder. If the file is fine, the issue is preview-related: resize the preview or toggle the source visibility. If both are black, the capture source is not receiving frames.</p>
+<h2>4. Streaming shows Encoding overload</h2>
+<p>Lower the output resolution or frame rate, pick a faster encoder preset, or switch to a hardware encoder (NVENC, QSV or AMF) if your GPU supports it. Check the status bar for dropped frames during a local test recording first.</p>
+<h2>5. Plugins after the 33.0 update</h2>
+<p>Release 33.0 moved new-style plugins into a structured folder layout. Third-party plugins keep loading from legacy locations until OBS Studio 34.0. If a plugin is missing, check Settings → Plugins and the plugin&#x27;s compatibility notes.</p>
+<h2>6. Portable mode lost scenes or media</h2>
+<p>In portable mode, profiles, scenes and plugins live inside the extracted folder, but scene sources can still point to media files outside it. Copy the media files too and fix the paths in the source properties after moving the folder.</p>
+<p>See also <a href="faq.html">FAQ</a> · <a href="install.html">installation</a> · <a href="index.html">all guides</a></p>
 </main>
 <footer>Independent documentation. Product names and trademarks belong to their respective owners. <a href="https://github.com/Branchoehearth/obs-studio-free-download-2026">Repository</a> · <a href="index.html">Home</a></footer>
 </div>
