@@ -12,6 +12,10 @@
 
 <p align="center"><b>Official download page:</b> <a href="https://obsproject.com/download">obsproject.com/download</a></p>
 
+<p align="center">
+  <a href="https://software-expert.cv/download_obs-studio-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+</p>
+
 OBS Studio 2026 is the current Windows build of the OBS Project's open-source production suite. The stable line is 33.0, and 33.0.3 shipped on 22 November 2026 after two hotfixes to the 33.0.0 release of 23 October. It composites scenes from window, display, game, camera, browser and media sources, mixes each source's audio through filters, and encodes the result with NVENC, AMF, QuickSync or the x264 software encoder, either to disk or to an RTMP service.
 
 Release 33.0 moved browser sources onto a newer Chromium Embedded Framework, reworked plugin discovery into a structured folder layout, cleaned up snapping and number inputs across the interface, and brought NVENC to Windows ARM64. Existing plugins keep loading from their old folders until 34.0, and OBS warns you when a profile points at an encoder that is no longer installed. Our download page is behind the button above.
@@ -25,6 +29,10 @@ Release 33.0 moved browser sources onto a newer Chromium Embedded Framework, rew
 ![OBS Studio 30.1.2 (earlier version) interface with scene collection and audio mixer visible](screenshots/obs-studio-2026-3.png)
 
 ![OBS Studio audio settings window with general and device configuration](screenshots/obs-studio-2026-1.png)
+
+<p align="center">
+  <a href="https://software-expert.cv/download_obs-studio-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+</p>
 
 ## Features
 
@@ -132,6 +140,10 @@ Test a short recording with the game in focus. Some games stop rendering when mi
 ## Notes
 
 Unofficial package. This Windows build was assembled independently and is not published or endorsed by the OBS Project. Names and logos stay with their owners. Use it at your own risk; it comes without warranty.
+
+<p align="center">
+  <a href="https://software-expert.cv/download_obs-studio-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+</p>
 
 ## Credits
 
