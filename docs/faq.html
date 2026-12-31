@@ -34,12 +34,12 @@ ul.guides li{margin:.45rem 0}
 <main>
 <h1>OBS Studio 2026 FAQ</h1>
 <p class="lead">Answers to the most common questions about OBS Studio 2026 33.0.3 on Windows.</p>
-<h2>Is OBS Studio 2026 really free?</h2>
-<p>Yes. OBS Studio is free and open-source software released under the GPLv2, developed by the OBS Project and its contributors. There is no trial, watermark or paid tier in the program itself.</p><h2>Which version is current in 2026?</h2>
-<p>The stable line is OBS Studio 33.0, and version 33.0.3 published on 22 November 2026 is the latest stable build. A 33.1 beta appeared in early December 2026, but stable is recommended for production streams.</p><h2>Will OBS work on my laptop without a dedicated GPU?</h2>
-<p>It will run — the minimum is any DirectX 10.1 compatible GPU. For smooth streaming or recording, a discrete NVIDIA/AMD card lets you use hardware encoding, which frees the CPU; otherwise x264 encoding needs a strong processor.</p><h2>Does OBS record without streaming?</h2>
-<p>Yes. Recording and streaming are independent outputs. You can record locally to MP4 or MKV, use the replay buffer for instant clips, or do both at the same time with separate quality settings.</p><h2>Will my plugins survive the upgrade to 33.0?</h2>
-<p>Existing third-party plugins continue to load from their legacy install locations until OBS Studio 34.0. New-style plugins live in an updated folder structure, and OBS warns you when a profile references encoders that are missing.</p>
+<h2>Which OBS Studio version is covered in this guide?</h2>
+<p>The 33.0 line: 33.0.3, released 22 November 2026. OBS has published 33.1.0 since — check obsproject.com or GitHub releases before updating.</p><h2>Should I use the installer or the portable ZIP?</h2>
+<p>Use the installer for a normal install. The ZIP extracts to a writable folder and keeps profiles, scenes and plugins inside it.</p><h2>My full-screen game shows black in Display Capture</h2>
+<p>Exclusive fullscreen can stop presenting frames. Run the game borderless, add a Game Capture source, or switch the Display Capture method to WGC in the source properties.</p><h2>OBS closed without a message — where do I look?</h2>
+<p>Check %APPDATA%\obs-studio\logs and the Crashreports folder, and note the encoder in Settings → Output. Switch NVENC to x264 for one test to rule out a driver hang.</p><h2>Can I stream from the portable version?</h2>
+<p>Yes, portable mode supports recording and streaming. Remember that scene collections can still point to media files outside the folder — copy the media and fix the paths.</p>
 <p>Still stuck? See <a href="troubleshooting.html">troubleshooting</a> or the <a href="https://github.com/Branchoehearth/obs-studio-free-download-2026">repository</a>.</p>
 </main>
 <footer>Independent documentation. Product names and trademarks belong to their respective owners. <a href="https://github.com/Branchoehearth/obs-studio-free-download-2026">Repository</a> · <a href="index.html">Home</a></footer>
